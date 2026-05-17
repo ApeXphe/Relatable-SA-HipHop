@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  
+  <style>
+    :root {
+      --dark-purple: #1e0033;
+      --bright-pink: #ff66cc;
+      --white: #ffffff;
+      --light-text: #e6e6e6;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--dark-purple);
+      color: var(--white);
+      line-height: 1.6;
+    }
+
+    a {
+      color: var(--bright-pink);
+      text-decoration: none;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px;
+      background: var(--dark-purple);
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 600px;
+      margin: 0 auto 30px;
+      color: var(--light-text);
+    }
+
+    .btn {
+      background-color: var(--white);
+      color: var(--dark-purple);
+      padding: 15px 30px;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background-color: var(--bright-pink);
+      color: var(--white);
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    .highlight {
+      color: var(--bright-pink);
+      font-weight: bold;
+    }
+
+    .artist-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 30px;
+    }
+
+    .artist-card {
+      background-color: #2b0055;
+      border-radius: 10px;
+      padding: 20px;
+      width: 200px;
+    }
+
+    .artist-card h3 {
+      margin-top: 10px;
+      font-size: 1.1rem;
+      color: var(--bright-pink);
+    }
+
+    footer {
+      background-color: #140022;
+      padding: 30px 20px;
+      text-align: center;
+      font-size: 0.9rem;
+      color: var(--light-text);
+    }
+
+    @media screen and (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+      h2 {
+        font-size: 1.5rem;
+      }
+      .artist-card {
+        width: 100%;
+        max-width: 300px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header>
+    <h1>Welcome to the Movement</h1>
+    <p>Your journey to the top starts here. Inspired by the greats, made for the now.</p>
+    <button class="btn" onclick="document.getElementById('get-started').scrollIntoView({ behavior: 'smooth' });">
+      Get Started
+    </button>
+  </header>
+
+  <!-- Mission Section -->
+  <section id="get-started">
+    <h2>🎤 Step Into the Movement</h2>
+    <p>
+      Hip hop is more than music — it's a story of <span class="highlight">hustle</span>, 
+      <span class="highlight">roots</span>, and <span class="highlight">growth</span>.
+    </p>
+    <p>
+      This platform helps upcoming artists like you learn from the journeys of stars like
+      <span class="highlight">A-Reece</span>, <span class="highlight">Nasty C</span>,
+      <span class="highlight">AKA</span>, and <span class="highlight">Pro</span>.
+    </p>
+  </section>
+
+  <!-- Inspired By -->
+  <section>
+    <h2 class="fade-in-up-on-scroll">Top Rappers In the Game</h2>
+    <p class="fade-in-up-on-scroll" style="max-width: 700px; margin: 0 auto 30px;">
+        Before the fame, they werejust like you young, hungry and full of potential.This section shines a light on Mzansi's hip hop pioneers whose stories inspire the next wave of greatness.
+    </p>
+    <div class="artist-grid">
+      <div class="artist-card">
+        <img src="reece.jpg" alt="A-Reece" style="width:100%; border-radius: 8px;">
+        <h3>A-Reece</h3>
+        <p>Independent grind. Lyricist. Visionary. A South African rapper and songwriter from Pretoria, celebrayed for his introspective lyrics, smooth flow, and storytelling that often explores personal experience, emotions, and youth culture. He is a leading figure in modern South African Hip Hop.</p>
+      </div>
+      <div class="artist-card">
+        <img src="images/OIP (16).webp" alt="Nasty C" style="width:100%; border-radius: 8px;">
+        <h3>Nasty C</h3>
+        <p>Global dreams from Durban to the world. A South African rapper, songwriter, and record producer from Durban, widely recognized for his versatile flow, catchy hooks, and global influence in Hip Hop. He has played a key role in bringing South African rap to the international stage.</p>
+      </div>
+      <div class="artist-card">
+        <img src="images/R (1).jpeg" alt="AKA" style="width:100%; border-radius: 8px;">
+        <h3>AKA</h3>
+        <p>Legacy. Swagger. Supa Mega forever. Was a South African rapper, songwriter, and entrepreneur from Cape Town , celebrated for his charismatic presence, chart-topping hits, and significant influence on modern South African Hip Hop. </p>
+      </div>
+</div>
+  </section>
+
+ <!-- Influental Artists -->
+  <section>
+    <h2>Influental Artists</h2>
+    <div class="artist-grid">
+      <div class="artist-card">
+        <img src="images/kwesta.jpeg" alt="Kwesta" style="width:100%; border-radius: 8px;">
+        <h3>kwesta</h3>
+        <p>Known for his deep voice, powerful lyrics, and iconic blend of township and global hip-hop.</p>
+      </div>
+      <div class="artist-card">
+        <img src="images/OIP (6).webp" alt="Youngsta CPT" style="width:100%; border-radius: 8px;">
+        <h3>Youngsta CPT</h3>
+        <p>South African rapper and songwriter from Cape Town, known for his energetic style, sharp lyrics and authentic storytelling that reflects street life and social issues. He is a prominent voice in South Africa Hip Hop, blending local slang and culture into his music.</p>
+      </div>
+      <div class="artist-card">
+        <img src="images/R (1).jpeg" alt="AKA" style="width:100%; border-radius: 8px;">
+        <h3>AKA</h3>
+        <p>Legacy. Swagger. Supa Mega forever.</p>
+      </div>
+</div>
+  </section>
+
+  <!-- Features -->
+  <section>
+    <h2>🚀 What You Can Do</h2>
+    <p>We built this for YOU, the next wave of South African hip-hop.</p>
+    <ul style="list-style: none; padding: 0; font-size: 1.1rem;">
+      <li>🎤 Upload and showcase your music</li>
+      <li>📚 Learn from the legends' journeys</li>
+      <li>🤝 Connect with other upcoming artists</li>
+      <li>📱 Mobile-friendly and easy to use</li>
+    </ul>
+  </section>
+
+  <!-- Call to Action -->
+  <section>
+    <h2>🌍 Join the Movement</h2>
+    <p>This is more than a website. It's a brotherhood. A sisterhood. A culture.</p>
+    <button class="btn">Create Your Profile</button>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Welcome to the Movement · Built for the future of SA Hip Hop<br>
+    Follow us: @movement_za · Contact: info@movementza.co.za
+  </footer>
+<script src="script.js"></script>
+</body>
+</html>
+  
